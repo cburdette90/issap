@@ -2,14 +2,14 @@
 
 An offline-capable practice app for the ISC2 ISSAP (Information Systems Security Architecture Professional) exam, built like the ENSLD app.
 
-- **500 original scenario questions**, mapped to the ISC2 ISSAP exam outline effective August 1, 2025:
+- **523 original scenario questions**, mapped to the ISC2 ISSAP exam outline effective August 1, 2025:
 
   | Domain | Weight | Bank | Per full exam |
   |---|---|---|---|
-  | 1. Governance, Risk, and Compliance (GRC) | 21% | 133 | 26 |
-  | 2. Security Architecture Modeling | 22% | 93 | 28 |
-  | 3. Infrastructure and System Security Architecture | 32% | 176 | 40 |
-  | 4. Identity and Access Management (IAM) Architecture | 25% | 98 | 31 |
+  | 1. Governance, Risk, and Compliance (GRC) | 21% | 135 | 26 |
+  | 2. Security Architecture Modeling | 22% | 97 | 28 |
+  | 3. Infrastructure and System Security Architecture | 32% | 185 | 40 |
+  | 4. Identity and Access Management (IAM) Architecture | 25% | 106 | 31 |
 
 - **Full practice exam**: 125 questions, 3-hour timer, flag and review, scored at the end (the real pass mark is 700/1000, so aim for 75%+ here).
 - **5-question test**: timed (7 min), scored at the end.
