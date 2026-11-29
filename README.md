@@ -19,6 +19,14 @@ An offline-capable practice app for the ISC2 ISSAP (Information Systems Security
 
 Questions use the ISC2 style: long scenarios that ask for the BEST, FIRST, or MOST appropriate action from an architect's and management point of view. Every question has an explanation covering why the distractors are wrong. Option lengths are balanced so the longest answer is not a giveaway. Questions stay at architect level: options describe capabilities and patterns, not product settings or protocol fields.
 
+Rules for writing or reviewing questions:
+
+- Every wrong option is something a competent engineer might actually propose. It fails on a specific constraint in the stem (scale, trust boundary, lifecycle, cost, policy, timing), not because it's an obvious bad practice.
+- No strawmen: no "collect the password," "accept the risk because it's unlikely," "do nothing," or options that break a constraint the stem just stated.
+- The correct option isn't the only one that uses the stem's key detail.
+- Use generic names (identity provider, device management, chat platform), not vendor products.
+- Scenarios are fictional and don't resemble the author's own employer or industry.
+
 ## Files
 
 - `index.html`: the app
