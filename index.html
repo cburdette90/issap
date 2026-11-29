@@ -94,8 +94,14 @@ const DOMAINS = {
   3:{name:"Infrastructure and System Security Architecture", w:32, n:40},
   4:{name:"Identity and Access Management (IAM) Architecture", w:25, n:31}
 };
+const SUBS = {
+  "1.1":"Identify legal, regulatory, organizational, and industry requirements","1.2":"Architecting for governance, risk, and compliance",
+  "2.1":"Identify security architecture approach","2.2":"Verify and validate design",
+  "3.1":"Identify infrastructure and system security requirements","3.2":"Architect infrastructure and system security","3.3":"Architect infrastructure and system cryptographic solutions",
+  "4.1":"Architect identity lifecycle","4.2":"Architect identity authentication","4.3":"Architect identity authorization","4.4":"Architect identity accounting"
+};
 // BANK is filled by bank/d1.js ... bank/d4.js
-// d=domain, q=question, o=options, a=correct option indexes, e=explanation
+// d=domain, s=subdomain (e.g. 3.2), q=question, o=options, a=correct option indexes, e=explanation
 // ---------- storage (fail-safe) ----------
 const KEY="issap-practice-v1", SKEY="issap-session-v1";
 let mem = {stats:{}, exams:[], size:10, study:false};
@@ -244,7 +250,7 @@ function renderQuestion(){
     <span class="spacer"></span>
     ${exam&&!study?`<span class="timer" id="tmr"></span>`:`<span class="small muted">${esc(S.title)}</span>`}
   </div>
-  <span class="tag">${q.d}.0 ${DOMAINS[q.d].name}</span> ${multi?`<span class="tag">Choose ${q.a.length}</span>`:""}
+  <span class="tag">${q.d}.0 ${DOMAINS[q.d].name}</span> ${q.s&&SUBS[q.s]?`<span class="tag">${q.s} ${SUBS[q.s]}</span>`:""} ${multi?`<span class="tag">Choose ${q.a.length}</span>`:""}
   <div class="qtext">${qhtml(q.q)}</div>
   <div id="opts">${it.order.map((oi,k)=>{
     let cls="opt";
